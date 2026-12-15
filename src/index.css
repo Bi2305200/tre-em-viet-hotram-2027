@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    background-color: #04121F;
+    color: #FAF7F2;
+  }
+
+  body {
+    overflow-x: hidden;
+    background: radial-gradient(circle at 15% 10%, rgba(14, 165, 164, 0.12), transparent 40%),
+      radial-gradient(circle at 85% 25%, rgba(212, 175, 55, 0.1), transparent 45%),
+      #04121F;
+  }
+}
+
+.font-serif-editorial {
+  font-family: 'Playfair Display', Georgia, Cambria, serif;
+}
+
+.text-gold-shimmer {
+  background: linear-gradient(
+    110deg,
+    #F8E7B0 0%,
+    #D4AF37 30%,
+    #FFF5D1 50%,
+    #C99E2C 70%,
+    #F5DE96 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: goldShine 6s linear infinite;
+}
+
+@keyframes goldShine {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.glass-ocean {
+  background: linear-gradient(
+    145deg,
+    rgba(10, 34, 54, 0.76) 0%,
+    rgba(6, 22, 36, 0.88) 100%
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-gold {
+  background: linear-gradient(
+    145deg,
+    rgba(212, 175, 55, 0.14) 0%,
+    rgba(10, 34, 54, 0.82) 100%
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(212, 175, 55, 0.34);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #04121F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.6);
+}

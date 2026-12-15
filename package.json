@@ -1,0 +1,28 @@
+{
+  "name": "tre-em-viet-hotram-2027",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/runner.mjs vite --port 5273",
+    "build": "node scripts/runner.mjs vite build",
+    "preview": "node scripts/runner.mjs vite preview --port 5274"
+  },
+  "dependencies": {
+    "framer-motion": "^12.4.7",
+    "lenis": "^1.1.20",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@types/node": "^22.13.5",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.9",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  }
+}
